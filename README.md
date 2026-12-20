@@ -1,4 +1,4 @@
-# 🔥 Fire Alarm System Using Embedded Microcontroller
+#  Fire Alarm System Using Embedded Microcontroller
 
 ## Project Overview
 
